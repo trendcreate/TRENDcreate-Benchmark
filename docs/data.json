@@ -1,6 +1,6 @@
 {
-  "generated": "2026-07-11T04:33:06+00:00",
-  "count": 12,
+  "generated": "2026-08-27T22:29:50+00:00",
+  "count": 13,
   "entries": [
     {
       "combo": "AMD_A8-3870_APU_with_Radeon_tm_HD_Graphics__NVIDIA_TITAN_X_Pascal",
@@ -171,6 +171,23 @@
       "gpu_diffusion": null,
       "runs": 1,
       "last": "2026-06-27T23:27:12+00:00"
+    },
+    {
+      "combo": "Intel_R_Xeon_R_CPU_E5-2650_v4_2.20GHz__NVIDIA-SMI_has_failed_because_you_do_not_have_suffient_permissions._Please_try_running_as_an_administrator",
+      "cpu": "Intel(R) Xeon(R) CPU E5-2650 v4 @ 2.20GHz",
+      "gpu": "NVIDIA-SMI has failed because you do not have suffient permissions. Please try running as an administrator.",
+      "arch": "AMD64",
+      "cores": "12",
+      "threads": 24,
+      "cpu_mhz": 2201.0,
+      "l3": "30 MB",
+      "vram_mb": 12288.0,
+      "single": 835.8,
+      "multi": 11933.0,
+      "gpu_vcalc": 6235.4,
+      "gpu_diffusion": null,
+      "runs": 1,
+      "last": "2026-08-27T22:29:50+00:00"
     },
     {
       "combo": "Intel_R_Xeon_R_CPU_E5-2650_v4_2.20GHz__NVIDIA_TITAN_X_Pascal",
