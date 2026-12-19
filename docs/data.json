@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T23:26:42+00:00",
+  "generated": "2026-12-19T23:40:47+00:00",
   "count": 14,
   "entries": [
     {
@@ -216,12 +216,12 @@
       "cpu_mhz": null,
       "l3": "30 MiB (1 インスタンス)",
       "vram_mb": 16384.0,
-      "single": 3741.4,
-      "multi": 39271.4,
+      "single": 3992.5,
+      "multi": 39617.2,
       "gpu_vcalc": 9792.0,
-      "gpu_diffusion": null,
-      "runs": 1,
-      "last": "2026-12-19T23:26:42+00:00"
+      "gpu_diffusion": 51923.3,
+      "runs": 2,
+      "last": "2026-12-19T23:40:47+00:00"
     },
     {
       "combo": "Intel_R_Xeon_R_Gold_6230_CPU_2.10GHz__N_A",

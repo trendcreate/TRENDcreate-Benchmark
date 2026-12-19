@@ -12,10 +12,11 @@
     "gpu_sm_clock_mhz": 1530.0
   },
   "best": {
-    "cpu_single": 3741.4,
-    "cpu_multi": 39271.4,
+    "cpu_single": 3992.5,
+    "cpu_multi": 39617.2,
     "gpu_vcalc": 9792.0,
-    "multi_ratio": 0.44
+    "multi_ratio": 0.44,
+    "gpu_diffusion": 51923.3
   },
   "runs": [
     {
@@ -26,6 +27,17 @@
         "cpu_multi": 39271.4,
         "gpu_vcalc": 9792.0,
         "gpu_diffusion": null,
+        "multi_ratio": 0.44
+      }
+    },
+    {
+      "timestamp": "2026-12-19T23:40:47+00:00",
+      "source": "issue",
+      "scores": {
+        "cpu_single": 3992.5,
+        "cpu_multi": 39617.2,
+        "gpu_vcalc": 9792.0,
+        "gpu_diffusion": 51923.3,
         "multi_ratio": 0.44
       }
     }
