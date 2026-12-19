@@ -1,0 +1,33 @@
+{
+  "combo": "Intel_R_Xeon_R_CPU_E5-2650_v4_2.20GHz__Tesla_V100-SXM2-16GB",
+  "system": {
+    "cpu_model": "Intel(R) Xeon(R) CPU E5-2650 v4 @ 2.20GHz",
+    "architecture": "x86_64",
+    "cores_per_socket": "12",
+    "logical_processors": 24,
+    "cpu_mhz": null,
+    "l3_cache": "30 MiB (1 インスタンス)",
+    "gpu_name": "Tesla V100-SXM2-16GB",
+    "gpu_vram_mb": 16384.0,
+    "gpu_sm_clock_mhz": 1530.0
+  },
+  "best": {
+    "cpu_single": 3741.4,
+    "cpu_multi": 39271.4,
+    "gpu_vcalc": 9792.0,
+    "multi_ratio": 0.44
+  },
+  "runs": [
+    {
+      "timestamp": "2026-12-19T23:26:42+00:00",
+      "source": "issue",
+      "scores": {
+        "cpu_single": 3741.4,
+        "cpu_multi": 39271.4,
+        "gpu_vcalc": 9792.0,
+        "gpu_diffusion": null,
+        "multi_ratio": 0.44
+      }
+    }
+  ]
+}

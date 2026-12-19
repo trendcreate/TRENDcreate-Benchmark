@@ -1,6 +1,6 @@
 {
-  "generated": "2026-08-27T22:29:50+00:00",
-  "count": 13,
+  "generated": "2026-12-19T23:26:42+00:00",
+  "count": 14,
   "entries": [
     {
       "combo": "AMD_A8-3870_APU_with_Radeon_tm_HD_Graphics__NVIDIA_TITAN_X_Pascal",
@@ -205,6 +205,23 @@
       "gpu_diffusion": 26614.7,
       "runs": 2,
       "last": "2026-07-11T04:33:06+00:00"
+    },
+    {
+      "combo": "Intel_R_Xeon_R_CPU_E5-2650_v4_2.20GHz__Tesla_V100-SXM2-16GB",
+      "cpu": "Intel(R) Xeon(R) CPU E5-2650 v4 @ 2.20GHz",
+      "gpu": "Tesla V100-SXM2-16GB",
+      "arch": "x86_64",
+      "cores": "12",
+      "threads": 24,
+      "cpu_mhz": null,
+      "l3": "30 MiB (1 インスタンス)",
+      "vram_mb": 16384.0,
+      "single": 3741.4,
+      "multi": 39271.4,
+      "gpu_vcalc": 9792.0,
+      "gpu_diffusion": null,
+      "runs": 1,
+      "last": "2026-12-19T23:26:42+00:00"
     },
     {
       "combo": "Intel_R_Xeon_R_Gold_6230_CPU_2.10GHz__N_A",
